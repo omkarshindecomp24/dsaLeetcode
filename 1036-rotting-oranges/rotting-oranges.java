@@ -1,6 +1,5 @@
 class Solution {
     public int orangesRotting(int[][] grid) {
-        boolean[][] visited = new boolean[grid.length][grid[0].length];
         int max = -1, fresh = 0;
         Queue<int[]> q = new ArrayDeque<>();
         for (int i = 0; i < grid.length; i++) {
@@ -31,7 +30,7 @@ class Solution {
         int count = -1;
 
         while (!q.isEmpty()) {
-             size = q.size();
+            size = q.size();
             for (int i = 0; i < size; i++) {
                 int[] ans = q.poll();
                 for (int[] d : dir) {
