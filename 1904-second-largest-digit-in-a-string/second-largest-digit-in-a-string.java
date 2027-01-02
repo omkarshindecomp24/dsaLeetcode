@@ -5,9 +5,9 @@ class Solution {
 
         for(int i=0;i<s.length();i++){
             char ch=s.charAt(i);
-            if((s.charAt(i)-'a')<0  ||(s.charAt(i)-'a')>26 ){
+            if((ch-'a')<0  ||(ch-'a')>26 ){
                 
-                int a=Integer.parseInt(""+ch);
+                int a=ch-'0';
                 if(a>m){
                   
                     sm=m;
